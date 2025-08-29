@@ -173,7 +173,7 @@ export default function Home() {
                   <CardTitle className="flex items-center gap-2"><User /> User Details</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-3 text-sm">
-                  <p className="flex justify-between"><strong>Status:</strong> <Badge variant={response.is_success ? "default" : "destructive"}>{response.is_success ? "Success" : "Failed"}</Badge></p>
+                  <div className="flex justify-between"><span><strong>Status:</strong></span> <Badge variant={response.is_success ? "default" : "destructive"}>{response.is_success ? "Success" : "Failed"}</Badge></div>
                   <p className="flex justify-between items-center"><strong className="mr-2">User ID:</strong> <span className="truncate text-right">{response.user_id}</span></p>
                   <p className="flex justify-between items-center"><Mail className="mr-2 h-4 w-4 shrink-0"/> <span className="truncate text-right">{response.email}</span></p>
                   <p className="flex justify-between items-center"><Contact className="mr-2 h-4 w-4 shrink-0"/> <span className="truncate text-right">{response.roll_number}</span></p>
